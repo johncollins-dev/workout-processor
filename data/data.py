@@ -1,10 +1,3 @@
-"""
-data.py
-
-Provides data structures for holding the all the data in an xlsx sheet
-Structures will be used to enter data into reps database
-"""
-
 from __future__ import annotations
 from dataclasses import dataclass, field
 import datetime
