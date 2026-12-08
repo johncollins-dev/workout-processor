@@ -1,52 +1,52 @@
 import pytest
 from datetime import datetime
 from data.data import Exercise, Set, Line, Block, Workout
-from builder import build_tag, build_set, build_line, build_block
+from builder import build_tag, build_exercise, build_set, build_line, build_block
 from printer import print_tag, print_line, print_block, print_workout, Printer
 
 @pytest.fixture
 def exercise_1():
-    return [build_exercise('WGS', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('WGS', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_2():
-    return [build_exercise('Corner Pec Stretch', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('Corner Pec Stretch', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_3():
-    return [build_exercise('Quad/Hamstring Stretch', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('Quad/Hamstring Stretch', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_4():
-    return [build_exercise('Glute Bridge', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('Glute Bridge', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_5():
-    return [build_exercise('Shoulder Taps and Mountain Climbers', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('Shoulder Taps and Mountain Climbers', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_6():
-    return [build_exercise('DB Incline Press', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('DB Incline Press', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_7():
-    return [build_exercise('DB Incline Row', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('DB Incline Row', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_8():
-    return [build_exercise('BB Back Squat', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('BB Back Squat', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_9():
-    return [build_exercise('BB Deadlift', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('BB Deadlift', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_10():
-    return [build_exercise('MB Decline Crunch', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('MB Decline Crunch', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def exercise_11():
-    return [build_exercise('MB Russian Twist', 'youtube url', 'instructions', 'description', 'yt url')]
+    return build_exercise('MB Russian Twist', 'youtube url', 'instructions', 'description', 'yt url')
 
 @pytest.fixture
 def sets_1():
@@ -135,6 +135,37 @@ def sets_12():
             build_set('Set 2', 12, 5, 0.0, 'slow', 1),
             build_set('Set 3', 12, 5, 0.0, 'slow', 2)
     ]
+
+@pytest.fixture
+def line_1(exercise_1, sets_1):
+    '''wgs'''
+    return build_line(30, 0, exercise_1, sets_1)
+
+@pytest.fixture
+def line_2(exercise_2, sets_2):
+    '''corner pec stretch'''
+    return build_line(30, 1, exercise_2, sets_2)
+
+@pytest.fixture
+def line_3(exercise_3, sets_3):
+    '''quad/hamstring stretch'''
+    return build_line(30, 2, exercise_3, sets_3)
+
+@pytest.fixture
+def line_4(exercise_4, sets_4):
+    '''glute bridge'''
+    return build_line(30, 3, exercise_4, sets_4)
+
+@pytest.fixture
+def line_5(exercise_5, sets_5):
+    '''shoulder taps and mountain climbers'''
+    return build_line(30, 4, exercise_5, sets_5)
+
+@pytest.fixture
+def line_6(exercise_6, sets_6):
+    '''db incline press'''
+    return build_line(30, 5, exercise_6, sets_6)
+
 
 @pytest.fixture
 def warmup_tags():
