@@ -5,6 +5,50 @@ from builder import build_tag, build_set, build_line, build_block
 from printer import print_tag, print_line, print_block, print_workout, Printer
 
 @pytest.fixture
+def exercise_1():
+    return [build_exercise('WGS', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_2():
+    return [build_exercise('Corner Pec Stretch', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_3():
+    return [build_exercise('Quad/Hamstring Stretch', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_4():
+    return [build_exercise('Glute Bridge', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_5():
+    return [build_exercise('Shoulder Taps and Mountain Climbers', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_6():
+    return [build_exercise('DB Incline Press', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_7():
+    return [build_exercise('DB Incline Row', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_8():
+    return [build_exercise('BB Back Squat', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_9():
+    return [build_exercise('BB Deadlift', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_10():
+    return [build_exercise('MB Decline Crunch', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
+def exercise_11():
+    return [build_exercise('MB Russian Twist', 'youtube url', 'instructions', 'description', 'yt url')]
+
+@pytest.fixture
 def warmup_tags():
     return [build_tag('warm-up'), build_tag('stretch'), build_tag('mobility')]
 
