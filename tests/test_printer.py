@@ -49,6 +49,94 @@ def exercise_11():
     return [build_exercise('MB Russian Twist', 'youtube url', 'instructions', 'description', 'yt url')]
 
 @pytest.fixture
+def sets_1():
+    '''wgs'''
+    return [build_set('Set 1', 8, 0, 0.0, 'slow', 0)]
+
+@pytest.fixture
+def sets_2():
+    '''corner pec stretch'''
+    return [build_set('Set 1', 8, 0, 0.0, 'slow', 0)]
+
+@pytest.fixture
+def sets_3():
+    '''quad/hamstring'''
+    return [build_set('Set 1', 8, 0, 0.0, 'slow', 0)]
+
+@pytest.fixture
+def sets_4():
+    '''TFL'''
+    return [build_set('Set 1', 8, 0, 0.0, 'slow', 0)]
+
+@pytest.fixture
+def sets_5():
+    '''glute bridge'''
+    return [build_set('Set 1', 8, 0, 0.0, 'slow', 0)]
+
+@pytest.fixture
+def sets_6():
+    '''shoulder taps and mountain climbers'''
+    return [build_set('Set 1', 8, 0, 0.0, 'slow', 0)]
+
+@pytest.fixture
+def sets_7():
+    '''db incline press'''
+    return [
+            build_set('Set 1', 8, 40.0, 0.0, 'slow', 0),
+            build_set('Set 2', 8, 50.0, 0.0, 'slow', 1),
+            build_set('Set 3', 8, 60.0, 0.0, 'slow', 2),
+            build_set('Set 4', 8, 80.0, 0.0, 'slow', 3)
+    ]
+
+@pytest.fixture
+def sets_8():
+    '''db incline row'''
+    return [
+            build_set('Set 1', 8, 45.0, 0.0, 'slow', 0),
+            build_set('Set 2', 8, 55.0, 0.0, 'slow', 1),
+            build_set('Set 3', 6, 60.0, 0.0, 'slow', 2),
+            build_set('Set 4', 6, 65.0, 0.0, 'slow', 3)
+    ]
+
+@pytest.fixture
+def sets_9():
+    '''bb back squat'''
+    return [
+            build_set('Set 1', 10, 60.0, 0.0, 'slow', 0),
+            build_set('Set 2', 10, 70.0, 0.0, 'slow', 1),
+            build_set('Set 3', 8, 80.0, 0.0, 'slow', 2),
+            build_set('Set 4', 8, 85.0, 0.0, 'slow', 3)
+    ]
+
+@pytest.fixture
+def sets_10():
+    '''bb deadlift'''
+    return [
+            build_set('Set 1', 8, 60.0, 0.0, 'slow', 0),
+            build_set('Set 2', 8, 60.0, 0.0, 'slow', 1),
+            build_set('Set 3', 8, 70.0, 0.0, 'slow', 2),
+            build_set('Set 4', 8, 70.0, 0.0, 'slow', 3)
+    ]
+
+@pytest.fixture
+def sets_11():
+    '''mb decline crunch'''
+    return [
+            build_set('Set 1', 12, 5, 0.0, 'slow', 0),
+            build_set('Set 2', 12, 5, 0.0, 'slow', 1),
+            build_set('Set 3', 12, 5, 0.0, 'slow', 2)
+    ]
+
+@pytest.fixture
+def sets_12():
+    '''mb russian twist'''
+    return [
+            build_set('Set 1', 12, 5, 0.0, 'slow', 0),
+            build_set('Set 2', 12, 5, 0.0, 'slow', 1),
+            build_set('Set 3', 12, 5, 0.0, 'slow', 2)
+    ]
+
+@pytest.fixture
 def warmup_tags():
     return [build_tag('warm-up'), build_tag('stretch'), build_tag('mobility')]
 
