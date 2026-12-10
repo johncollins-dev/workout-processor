@@ -166,6 +166,18 @@ def line_6(exercise_6, sets_6):
     '''db incline press'''
     return build_line(30, 5, exercise_6, sets_6)
 
+@pytest.fixture
+def block_1(line_1, line_2, line_3, line_4, line_5):
+    '''warmup block'''
+    return build_block(
+        'Warm Up', 
+        'Full body warm up',
+        datetime(2026, 12, 10, 14, 30, 0),
+        5,
+        [line_1, line_2, line_3, line_4, line_5],
+        [build_tag('warmup'), build_tag('full body'), build_tag('stretch')]
+    )
+
 
 @pytest.fixture
 def warmup_tags():
