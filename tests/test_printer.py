@@ -167,6 +167,31 @@ def line_6(exercise_6, sets_6):
     return build_line(30, 5, exercise_6, sets_6)
 
 @pytest.fixture
+def line_7(exercise_7, sets_7):
+    '''db incline row'''
+    return build_line(30, 6, exercise_7, sets_7)
+
+@pytest.fixture
+def line_8(exercise_8, sets_8):
+    '''BB Back Squat'''
+    return build_line(30, 7, exercise_8, sets_8)
+
+@pytest.fixture
+def line_9(exercise_9, sets_9):
+    '''BB Deadlift'''
+    return build_line(30, 8, exercise_9, sets_9)
+
+@pytest.fixture
+def line_10(exercise_10, sets_10):
+    '''MB Decline Crunch'''
+    return build_line(30, 9, exercise_10, sets_10)
+
+@pytest.fixture
+def line_11(exercise_11, sets_11):
+    '''MB Russian Twist'''
+    return build_line(30, 10, exercise_11, sets_11)
+
+@pytest.fixture
 def block_1(line_1, line_2, line_3, line_4, line_5):
     '''warmup block'''
     return build_block(
@@ -176,6 +201,30 @@ def block_1(line_1, line_2, line_3, line_4, line_5):
         5,
         [line_1, line_2, line_3, line_4, line_5],
         [build_tag('warmup'), build_tag('full body'), build_tag('stretch')]
+    )
+
+@pytest.fixture
+def block_2(line_6, line_7, line_8, line_9):
+    '''strength block'''
+    return build_block(
+        'Strength',
+        'Full Body db upper bb lower',
+        datetime(2026, 12, 10, 14, 30, 0),
+        40,
+        [line_6, line_7, line_8, line_9],
+        [build_tag('full-body'), build_tag('barbell'), build_tag('dumbbell')]
+    )
+
+@pytest.fixture
+def block_3(line_10, line_11):
+    '''mb core superset'''
+    return build_block(
+        'MB Core Superset',
+        'AMSAP medicine ball core superset',
+        datetime(2026, 12, 10, 14, 30, 0),
+        5,
+        [line_10, line_11],
+        [build_tag('medicine-ball'), build_tag('core'), build_tag('abs')]
     )
 
 
