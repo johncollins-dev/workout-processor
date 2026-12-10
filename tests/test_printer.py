@@ -289,6 +289,19 @@ def test_print_block():
 
     assert result == expected
 
+def test_print_block_1(block_1):
+    expected = {"Title": "Warm Up",
+                "Description": "Full body warm up",
+                "Assigned": "12/10",
+                "Duration": "5 min",
+                "Lines": [print_line(line) for line in block_1.line_list],
+                "Tags": [print_tag(tag) for tag in block_1.tag_list],
+    }
+    result = print_block(block_1)
+
+    assert result == expected
+
+
 def test_print_workout():
     tags = [
         build_tag("kettlebell"),
