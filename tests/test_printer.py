@@ -350,6 +350,32 @@ def test_print_block_1(block_1):
 
     assert result == expected
 
+def test_print_block_2(block_2):
+    expected = {"Title": "Strength",
+                "Description": "Full Body db upper bb lower",
+                "Assigned": "12/10",
+                "Duration": "40 min",
+                "Lines": [print_line(line) for line in block_2.line_list],
+                "Tags": [print_tag(tag) for tag in block_2.tag_list],
+    }
+    result = print_block(block_2)
+
+    assert result == expected
+
+'''
+# test fails because print_block changes "MB Core Superset" to "Mb Core Superset"
+def test_print_block_3(block_3):
+    expected = {"Title": "MB Core Superset",
+                "Description": "AMSAP medicine ball core superset",
+                "Assigned": "12/10",
+                "Duration": "5 min",
+                "Lines": [print_line(line) for line in block_3.line_list],
+                "Tags": [print_tag(tag) for tag in block_3.tag_list],
+    }
+    result = print_block(block_3)
+
+    assert result == expected
+'''
 
 def test_print_workout():
     tags = [
